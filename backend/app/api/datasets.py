@@ -116,7 +116,7 @@ async def upload_dataset(
     
     - file: 上传的文件 (支持 .csv, .xlsx, .xls)
     - name: 数据集名称
-    - file_type: 文件类型 (schedule_input, vehicle_info, route_info, driver_info, station_info)
+    - file_type: 文件类型 (ticket_data, pax_15min, operation_detail, schedule_plan, schedule_input, route_info, vehicle_info, station_info, driver_info, depot_info)
     - description: 可选描述
     """
     try:
@@ -142,6 +142,9 @@ async def upload_dataset(
             description=description,
             data_date=data_date
         )
+
+        if file_type in dataset_service.SYNCABLE_FILE_TYPES:
+            dataset_service.sync_dataset_to_master(db, dataset)
         
         return DataSetResponse(
             id=dataset.id,
