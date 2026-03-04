@@ -1,0 +1,51 @@
+// 颜色系统 (基于.pen设计)
+$color-primary: #2563EB;
+$color-primary-dark: #1D4ED8;
+$color-primary-light: #DBEAFE;
+$color-success: #059669;
+$color-success-light: #D1FAE5;
+$color-warning: #F59E0B;
+$color-warning-light: #FEF3C7;
+$color-danger: #EF4444;
+$color-danger-light: #FEE2E2;
+
+// 中性色
+$color-text-primary: #111827;
+$color-text-secondary: #374151;
+$color-text-tertiary: #6B7280;
+$color-text-placeholder: #9CA3AF;
+$color-border: #E5E7EB;
+
+// 背景色
+$bg-page: #F3F4F6;
+$bg-card: #FFFFFF;
+$bg-sidebar: #1F2937;
+$bg-sidebar-active: #374151;
+$bg-table-header: #FAFAFA;
+$bg-table-alt: #F9FAFB;
+
+// 间距
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+
+// 圆角
+$radius-sm: 4px;
+$radius-md: 6px;
+$radius-lg: 8px;
+
+// 字体
+$font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+$font-size-xs: 12px;
+$font-size-sm: 13px;
+$font-size-base: 14px;
+$font-size-lg: 16px;
+$font-size-xl: 18px;
+$font-size-2xl: 20px;
+
+// 布局尺寸
+$sidebar-width: 240px;
+$header-height: 80px;
+$transition-base: all 0.3s ease;

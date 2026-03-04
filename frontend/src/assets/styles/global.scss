@@ -1,0 +1,54 @@
+@use './variables.scss' as *;
+@use './mixins.scss' as *;
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    height: 100%;
+    font-family: $font-family;
+    font-size: $font-size-base;
+    color: $color-text-primary;
+    background-color: $bg-page;
+    -webkit-font-smoothing: antialiased;
+}
+
+#app {
+    height: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul,
+li {
+    list-style: none;
+}
+
+// Element Plus 覆盖
+:root {
+    --el-color-primary: #{$color-primary};
+    --el-color-success: #{$color-success};
+    --el-color-warning: #{$color-warning};
+    --el-color-danger: #{$color-danger};
+}
+
+.common-card {
+    background: $bg-card;
+    border-radius: $radius-lg;
+    padding: $spacing-lg;
+    @include card-shadow;
+}
+
+.page-container {
+    padding: $spacing-lg;
+    height: 100%;
+    overflow-y: auto;
+    @include scrollbar;
+}

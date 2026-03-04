@@ -1,0 +1,17 @@
+algorithms:
+  - id: "alns_scheduling"
+    name: "ALNS排班主求解器"
+    description: "基于自适应大邻域搜索(ALNS)的车辆调度优化算法"
+    script_path: "solver/wrappers/runner_alns.py"
+    command_template: "python {script_path} --input_file {input_file} --output_file {output_file} --iterations {params.iterations}"
+    default_output: "model_results_alns.csv"
+    params_schema:
+      iterations: 
+        type: "int"
+        default: 1000
+        min: 100
+        description: "最大迭代次数"
+  
+  # Future algorithms can be added here
+  # - id: "demand_analysis"
+  #   ...
